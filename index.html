@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人博客</title>
+    <!-- 链接css -->
+    <link rel="stylesheet" type="text/css" href="1.css">
+    <!-- 链接JavaScript -->
+    <script type="text/javascript" src="1.js"></script>
+</head> 
+<body>
+    <!-- 粒子画布 -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- 导航栏 -->
+    <nav>
+        <a href="#home">首页</a>
+        <a href="#about">关于我</a>
+        <a href="#hobbies">兴趣爱好</a>
+        <a href="#contact">联系我</a>
+    </nav>
+
+    <!-- 主要内容 -->
+    <div class="container">
+        <!-- 首页/个人信息 -->
+        <section id="home" class="profile">
+            <img src="1.webp" alt="个人头像">
+            <h1>宋博</h1>
+            <p>前端开发爱好者 | 设计师 | 学习者</p>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about">
+            <h2>关于我</h2>
+            <p>大家好！我叫宋博，来自数据科学与大数据技术三班，学号23170403031，是一名热爱编程和设计的前端学习者。我喜欢探索新技术，不断提升自己的技能。目前正在学习HTML、CSS和JavaScript，希望能够成为一名优秀的前端开发工程师。</p>
+            <p>我相信持续学习和实践是成长的关键，欢迎一起交流学习！</p>
+        </section>
+
+        <!-- 兴趣爱好 -->
+        <section id="hobbies">
+            <h2>兴趣爱好</h2>
+            <div class="hobbies">
+                <div class="hobby-item">
+                    <h3>编程</h3>
+                    <p>喜欢编写代码，解决问题</p>
+                </div>
+                <div class="hobby-item">
+                    <h3>游戏</h3>
+                    <p>在游戏中体会竞技的快感</p>
+                </div>
+                <div class="hobby-item">
+                    <h3>旅行</h3>
+                    <p>探索不同的地方和文化</p>
+                </div>
+                <div class="hobby-item">
+                    <h3>摄影</h3>
+                    <p>记录生活中的美好瞬间</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系表单 -->
+        <section id="contact">
+            <h2>联系我</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" required placeholder="请输入您的姓名">
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱</label>
+                    <input type="email" id="email" required placeholder="请输入您的邮箱">
+                </div>
+                <div class="form-group">
+                    <label for="messageText">留言</label>
+                    <textarea id="messageText" rows="4" required placeholder="请输入您的留言"></textarea>
+                </div>
+                <button type="submit">发送消息</button>
+                <div id="message"></div>
+            </form>
+        </section>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2024 宋博的个人页面</p>
+    </footer>
+</body>
+</html>
